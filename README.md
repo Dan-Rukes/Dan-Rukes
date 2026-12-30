@@ -3,8 +3,9 @@
 I build AI agents and automation in Python. I'm also a technical support manager and network engineer in Orlando, FL.
 
 - 🤖 **AI engineering:** realtime voice agents, tool calling, agent memory and harness design
+- 🔗 **AI + operations:** wiring AI and automation into ticketing and operational workflows
 - 🛠️ **Automation:** Python, FastAPI, Flask, Docker, infrastructure scripting
-- 🎓 **Certifications:** AWS Certified AI Practitioner, Juniper JNCIP
+- 🎓 **Certifications:** AWS Certified AI Practitioner · JNCIP-SP · JNCIP-ENT · JNCIA-DC · Anthropic Claude Academy (Claude 101, Claude Cowork)
 - 🌐 **Networking:** BGP, MPLS, Juniper, multi-vendor carrier Ethernet
 
 #### Projects
