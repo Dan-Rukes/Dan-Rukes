@@ -4,7 +4,8 @@ I build AI agents and automation in Python. I'm also a technical support manager
 
 - 🤖 **AI engineering:** realtime voice agents, tool calling, agent memory and harness design
 - 🛠️ **Automation:** Python, FastAPI, Flask, Docker, infrastructure scripting
-- 🌐 **Networking:** BGP, MPLS, Juniper (JNCIP), multi-vendor carrier Ethernet
+- 🎓 **Certifications:** AWS Certified AI Practitioner, Juniper JNCIP
+- 🌐 **Networking:** BGP, MPLS, Juniper, multi-vendor carrier Ethernet
 
 #### Projects
 
